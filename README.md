@@ -7,7 +7,7 @@ credentials earned through the OpenAI Partner Network.
 
 ### Consultative Solutions Practitioner
 
-<img src="consultative-solutions.png" width="200">
+<img src="75104fc0-58f2-48e5-9fca-460a907f14c1.png" width="200">
 
 **Issuer:** OpenAI Partner Network
 
@@ -15,6 +15,6 @@ credentials earned through the OpenAI Partner Network.
 
 ### Applied AI Foundations
 
-<img src="applied-ai-foundations.png" width="200">
+<img src="9bb05d69-0ab3-491f-85e6-a482f7670815.png" width="200">
 
 **Issuer:** OpenAI Partner Network
